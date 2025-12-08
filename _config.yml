@@ -1,10 +1,10 @@
-site: Sidey
+site: Ecofeminist AI
 url: #yoururl
-title: Sidey
-description: Simple and minimalistic jekyll blogging theme.
+title: Ecofeminist AI
+description: 
 twitter:
   username: #yourusername
-  card: summary
+  card: #summary
   creator: #yourusername
 author:
   twitter: #yourusername
