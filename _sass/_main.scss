@@ -13,6 +13,7 @@ body {
 	line-height:1.5;
 	font-size: 1rem;
 	color: rgb(22, 23, 26);
+	background-color: #C9DAFC;
 }
 
 nav ul {
@@ -207,4 +208,33 @@ figcaption {
     {
         display: none !important;
     }
+}
+
+.headshot-img {
+	border-radius: 50%;
+	border-width: 2em;
+	border-color: #F4B752;
+}
+
+
+.card-name {
+  font-family: "Tourney", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-size: large;
+}
+
+.card {
+	background-color: #C9DAFC;
+}
+
+.card > p.card-text {
+font-family: "Major Mono Display", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.footer-img {
+	width: 20%;
 }
