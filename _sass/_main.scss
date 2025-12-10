@@ -210,10 +210,10 @@ figcaption {
     }
 }
 
-.headshot-img {
+img.headshot-img {
 	border-radius: 50%;
-	border-width: 2em;
-	border-color: #F4B752;
+	outline: 2px solid #94B8F8 ;
+	outline-offset: -4px;
 }
 
 
@@ -229,12 +229,26 @@ figcaption {
 	background-color: #C9DAFC;
 }
 
-.card > p.card-text {
-font-family: "Major Mono Display", monospace;
+
+.footer-img {
+	width: 20%;
+}
+
+h2 {
+	font-family: "Major Mono Display", monospace;
   font-weight: 400;
   font-style: normal;
 }
 
-.footer-img {
-	width: 20%;
+h3 {
+	font-family: "Saira Condensed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p.card-text {
+	font-family: "Saira Condensed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: large;
 }

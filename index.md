@@ -5,7 +5,7 @@ title: Ecofeminist AI
 
 <div class="card border-0" style="background-color: #E6EC7C; border-radius: 10%">
   <div class="card-body">
-    Ecofeminist AI is a project at KTH Royal Institute of Technology working toward developing Intersectional Feminist AI for visibility, justice, and sustainability.
+    Ecofeminist AI is a project at KTH Royal Institute of Technology working toward developing Intersectional Feminist AI for visibility, justice, and sustainability. 
   </div>
 </div>
 
